@@ -1,60 +1,241 @@
-RESTORE
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Privacy Policy — Restore</title>
+<style>
+  :root {
+    --ink: #16211D;
+    --muted: #5B675F;
+    --paper: #FBFAF6;
+    --line: rgba(22, 33, 29, 0.14);
+    --accent: #2F806C;
+    --callout: #EEF3F0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    line-height: 1.65;
+  }
+  .page {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  .eyebrow {
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 700;
+    margin: 0 0 10px;
+  }
+  h1 {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    margin: 0 0 8px;
+  }
+  .updated {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 0 0 40px;
+  }
+  h2 {
+    font-size: 19px;
+    font-weight: 700;
+    margin: 40px 0 12px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 8px;
+  }
+  p, li {
+    font-size: 15.5px;
+    color: var(--ink);
+  }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  strong { font-weight: 700; }
+  a { color: var(--accent); }
+  .callout {
+    background: var(--callout);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 0 0 16px;
+    font-size: 14.5px;
+    color: var(--ink);
+  }
+  .callout p:last-child { margin-bottom: 0; }
+  .fill-in {
+    background: #FFF3D6;
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-weight: 600;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 0 16px;
+    font-size: 14px;
+  }
+  th, td {
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  th {
+    color: var(--muted);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    font-size: 13px;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <p class="eyebrow">Restore</p>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: <span class="fill-in">[DATE — fill in when published]</span></p>
 
-Privacy Policy
-Last updated: [DATE — fill in when published]
+  <p>
+    This policy explains what information Restore collects, why, and what control you have over it. Restore is
+    built around a simple default: everything stays on your device unless you explicitly choose to create an
+    account to back it up.
+  </p>
 
-This policy explains what information Restore collects, why, and what control you have over it. Restore is built around a simple default: everything stays on your device unless you explicitly choose to create an account to back it up.
+  <h2>1. Who controls this data</h2>
+  <p>
+    Restore is provided by <span class="fill-in">[YOUR NAME / COMPANY NAME]</span>, based in the United Kingdom.
+    For any question about this policy or your data, contact
+    <span class="fill-in">[YOUR CONTACT EMAIL]</span>.
+  </p>
 
-1. Who controls this data
-Restore is provided by [YOUR NAME / COMPANY NAME], based in the United Kingdom. For any question about this policy or your data, contact [YOUR CONTACT EMAIL].
+  <h2>2. If you don't create an account</h2>
+  <p>
+    By default, Restore doesn't ask you to sign up for anything, and nothing you do in the app leaves your phone.
+    Your streak, journal entries, mood check-ins, badges, triggers, and every other piece of your progress are
+    stored only in the app's local storage on this device. We have no server, database, or way to see any of it.
+  </p>
 
-2. If you don't create an account
-By default, Restore doesn't ask you to sign up for anything, and nothing you do in the app leaves your phone. Your streak, journal entries, mood check-ins, badges, triggers, and every other piece of your progress are stored only in the app's local storage on this device. We have no server, database, or way to see any of it.
+  <h2>3. If you create a "Protect My Progress" account</h2>
+  <p>
+    Creating an account is entirely optional, off by default, and only exists so your progress can be restored if
+    you lose or change your device. If you turn it on, we collect:
+  </p>
+  <ul>
+    <li><strong>Your email address and password</strong>, used only to sign you in. Passwords are handled by our
+      authentication provider (Supabase) and are never visible to us in plain text.</li>
+    <li><strong>A backup of your progress</strong> — streak dates, journal entries, mood check-ins, badges,
+      relapse/urge records, triggers, and preferences — stored encrypted at rest and in transit, scoped so only
+      your own signed-in account can ever read or write it.</li>
+  </ul>
+  <div class="callout">
+    <p>
+      Your video message to your future self is the one exception: it is <strong>never</strong> uploaded or backed
+      up, account or not. It stays only in this device's local storage, and is permanently deleted if you delete
+      the app or use "delete data on this device."
+    </p>
+  </div>
 
-3. If you create a "Protect My Progress" account
-Creating an account is entirely optional, off by default, and only exists so your progress can be restored if you lose or change your device. If you turn it on, we collect:
+  <h2>4. Ask Restore (AI chat)</h2>
+  <p>
+    If this feature is enabled in your version of the app, and only for signed-in Protect My Progress account
+    holders, messages you send are sent to our AI provider (Anthropic) to generate a reply. We do not store the
+    content of these conversations on our servers — only a daily message count is retained, tied to your account,
+    so we can enforce a fair usage limit. The conversation itself only ever exists on your device while the chat
+    screen is open, and is gone the moment you leave it.
+  </p>
 
-Your email address and password, used only to sign you in. Passwords are handled by our authentication provider (Supabase) and are never visible to us in plain text.
-A backup of your progress — streak dates, journal entries, mood check-ins, badges, relapse/urge records, triggers, and preferences — stored encrypted at rest and in transit, scoped so only your own signed-in account can ever read or write it.
-Your video message to your future self is the one exception: it is never uploaded or backed up, account or not. It stays only in this device's local storage, and is permanently deleted if you delete the app or use "delete data on this device."
+  <h2>5. Face ID / Touch ID</h2>
+  <p>
+    If you turn on App Lock, your device's own operating system handles the Face ID or Touch ID check. Restore
+    only ever receives a yes-or-no result from the OS. We never see, receive, or store any biometric data
+    ourselves.
+  </p>
 
-4. Ask Restore (AI chat)
-If this feature is enabled in your version of the app, and only for signed-in Protect My Progress account holders, messages you send are sent to our AI provider (Anthropic) to generate a reply. We do not store the content of these conversations on our servers — only a daily message count is retained, tied to your account, so we can enforce a fair usage limit. The conversation itself only ever exists on your device while the chat screen is open, and is gone the moment you leave it.
+  <h2>6. Who else sees your data</h2>
+  <table>
+    <thead><tr><th>Who</th><th>What they handle</th></tr></thead>
+    <tbody>
+      <tr><td>Supabase</td><td>Hosts account authentication and your encrypted progress backup, if you create an account.</td></tr>
+      <tr><td>Anthropic</td><td>Generates replies for Ask Restore, if and when that feature is enabled — sees only the message you send at the time, nothing else.</td></tr>
+      <tr><td>Apple / Google</td><td>Handle app distribution and subscription billing. We never see or store your payment card details — that's entirely between you and Apple/Google.</td></tr>
+    </tbody>
+  </table>
+  <p>
+    We do not use any advertising or analytics tracking in this app, and we do not sell or share your data with
+    anyone for marketing purposes.
+  </p>
 
-5. Face ID / Touch ID
-If you turn on App Lock, your device's own operating system handles the Face ID or Touch ID check. Restore only ever receives a yes-or-no result from the OS. We never see, receive, or store any biometric data ourselves.
+  <h2>7. Why we're allowed to process this data</h2>
+  <p>
+    Where you've created an account, we process your email and progress data because it's necessary to provide the
+    backup service you've asked for (performance of a contract), and because you've actively opted in by creating
+    the account (consent). You can withdraw that consent at any time by deleting your account.
+  </p>
 
-6. Who else sees your data
-WHO	WHAT THEY HANDLE
-Supabase	Hosts account authentication and your encrypted progress backup, if you create an account.
-Anthropic	Generates replies for Ask Restore, if and when that feature is enabled — sees only the message you send at the time, nothing else.
-Apple / Google	Handle app distribution and subscription billing. We never see or store your payment card details — that's entirely between you and Apple/Google.
-We do not use any advertising or analytics tracking in this app, and we do not sell or share your data with anyone for marketing purposes.
+  <h2>8. How long we keep it</h2>
+  <p>
+    Account data is kept for as long as your account exists. Local, on-device data is kept for as long as the app
+    is installed, or until you use "delete data on this device" in the sign-out options.
+  </p>
 
-7. Why we're allowed to process this data
-Where you've created an account, we process your email and progress data because it's necessary to provide the backup service you've asked for (performance of a contract), and because you've actively opted in by creating the account (consent). You can withdraw that consent at any time by deleting your account.
+  <h2>9. Your rights</h2>
+  <p>You can, at any time, from within the app:</p>
+  <ul>
+    <li><strong>Delete your account</strong> — permanently deletes your account, your cloud backup, and cascades to
+      remove every record tied to it. This cannot be undone.</li>
+    <li><strong>Sign out and keep your data</strong> — stops backing up but leaves everything on this device as-is.</li>
+    <li><strong>Sign out and delete your data</strong> — wipes this device's copy after saving a final backup to
+      your account first.</li>
+  </ul>
+  <p>
+    You also have the right to request a copy of your data, correct inaccurate data, or object to our processing
+    of it, by contacting us at <span class="fill-in">[YOUR CONTACT EMAIL]</span>. UK residents can also complain to
+    the <a href="https://ico.org.uk" target="_blank" rel="noopener">Information Commissioner's Office (ICO)</a> if
+    you believe your data has been mishandled.
+  </p>
 
-8. How long we keep it
-Account data is kept for as long as your account exists. Local, on-device data is kept for as long as the app is installed, or until you use "delete data on this device" in the sign-out options.
+  <h2>10. Age restriction</h2>
+  <p>
+    Restore is intended for users aged 18 and over. We do not knowingly collect data from anyone under 18.
+  </p>
 
-9. Your rights
-You can, at any time, from within the app:
+  <h2>11. International data transfers</h2>
+  <p>
+    Our service providers (Supabase, Anthropic) may process data on servers located outside the UK. Where that
+    happens, we rely on their own compliance with UK/EU data protection standards, including standard contractual
+    clauses where applicable.
+  </p>
 
-Delete your account — permanently deletes your account, your cloud backup, and cascades to remove every record tied to it. This cannot be undone.
-Sign out and keep your data — stops backing up but leaves everything on this device as-is.
-Sign out and delete your data — wipes this device's copy after saving a final backup to your account first.
-You also have the right to request a copy of your data, correct inaccurate data, or object to our processing of it, by contacting us at [YOUR CONTACT EMAIL]. UK residents can also complain to the Information Commissioner's Office (ICO) if you believe your data has been mishandled.
+  <h2>12. Changes to this policy</h2>
+  <p>
+    We may update this policy from time to time. If we make a material change, we'll update the "last updated"
+    date above.
+  </p>
 
-10. Age restriction
-Restore is intended for users aged 18 and over. We do not knowingly collect data from anyone under 18.
+  <h2>13. Contact</h2>
+  <p>
+    Questions about this policy or your data: <span class="fill-in">[YOUR CONTACT EMAIL]</span>.
+  </p>
 
-11. International data transfers
-Our service providers (Supabase, Anthropic) may process data on servers located outside the UK. Where that happens, we rely on their own compliance with UK/EU data protection standards, including standard contractual clauses where applicable.
-
-12. Changes to this policy
-We may update this policy from time to time. If we make a material change, we'll update the "last updated" date above.
-
-13. Contact
-Questions about this policy or your data: [YOUR CONTACT EMAIL].
-
-This page describes Restore's actual technical implementation as of the date above. It has not been reviewed by a solicitor — recommended before wide release, particularly the data-controller and international-transfer sections, which have UK GDPR–specific requirements.
+  <footer>
+    This page describes Restore's actual technical implementation as of the date above. It has not been reviewed
+    by a solicitor — recommended before wide release, particularly the data-controller and international-transfer
+    sections, which have UK GDPR–specific requirements.
+  </footer>
+</div>
+</body>
+</html>
